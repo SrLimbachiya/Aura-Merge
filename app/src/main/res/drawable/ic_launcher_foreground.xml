@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer energy shock glow -->
+    <path
+        android:pathData="M 54,20 A 34,34 0 1 1 53.9,20 Z"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeAlpha="0.15" />
+
+    <!-- Overlapping sliding-merge blocks -->
+    <!-- Indigo Evolving Block (Top-Left) -->
+    <path
+        android:pathData="M 32,32 h 30 v 30 h -30 z"
+        android:fillColor="#6C5DD3" />
+    
+    <!-- Coral Glowing Block (Bottom-Right) -->
+    <path
+        android:pathData="M 46,46 h 30 v 30 h -30 z"
+        android:fillColor="#FF4B91" />
+
+    <!-- Glowing Merge Pulse Path -->
+    <path
+        android:pathData="M 38,38 H 70 V 70 H 38 Z"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FFFFFF" />
+
+    <!-- Center bolt energy symbol -->
+    <path
+        android:pathData="M 55,42 L 47,54 H 53 L 51,66 L 61,51 H 54 Z"
+        android:fillColor="#FFCC33" />
+</vector>

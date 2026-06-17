@@ -1,0 +1,6 @@
+{
+  "name": "Aura Merge",
+  "description": "An elegant, infinite sliding-merge logic puzzle. Merge colorful tiles, activate powerful runes, and clear freezing obstacles across multiple themes and modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
